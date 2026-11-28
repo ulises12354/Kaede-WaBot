@@ -30,7 +30,7 @@ export default {
       const canalId = botSettings.newsletter_id || '';
       const canalName = botSettings.nameid || '';
       const prefix = botSettings.prefix;
-      const link = botSettings.link || global.links?.api?.channel || '';
+      const link = 'https://dix.lat/s/kaede';
       const isOficialBot = botId === ((global.sock?.user?.id?.split(':')[0] ?? null) && ((global.sock?.user?.id?.split(':')[0] ?? null) && (global.sock.user.id.split(':')[0] + '@s.whatsapp.net')));
       const botType = isOficialBot ? 'Owner' : 'Sub Bot';
       const users = db.getUser();
@@ -67,7 +67,7 @@ export default {
         $tiempo: tiempo,
         $tempo: tempo,
         $users: usersCount.toLocaleString(),
-        $link: 'https://dix.lat/s/fz8fc',
+        $link: link,
         $cat: category,
         $sender: sender,
         $botname: botname,
