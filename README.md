@@ -61,7 +61,7 @@ cd Kaede-WaBot
 ### 5. Instalar las dependencias de Node.js
 
 ```bash
-yarn install
+npm install
 ```
 
 ### 6. Iniciar Kaede WaBot
