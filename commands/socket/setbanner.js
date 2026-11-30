@@ -11,7 +11,7 @@ async function uploadImage(buffer, mime) {
 
   form.append('file', blob, fileName);
 
-  const res = await fetch('https://cdn.dix.lat/upload', {
+  const res = await fetch('https://cdn.dixhub.one/upload', {
     method: 'POST',
     body: form,
     headers: {
